@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+html, body, #root {
+  height: 100%;
+  margin:0;
+  background-color:#0D1B2A;
+  overflow: hidden; 
+  font-family: 'Segoe UI', sans-serif;
+  color: #111827;
+}
+
+.app-wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  
+}
+
+.content-wrap {
+  margin-top: 60px; 
+  margin-bottom: 40px; 
+  height: calc(100vh - 100px); 
+  overflow: auto; 
+  padding: 20px;
+}
+
+
+/*
+.card{
+  border: 1px solid blanchedalmond;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 250px;
+  margin: 10px;
+  text-align: center;
+  display: inline-block;
+
+}
+
+.card.cardImage{
+  max-width: 60%;
+  height: auto;
+  border-radius: 50%;
+}*/

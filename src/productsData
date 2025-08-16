@@ -1,0 +1,156 @@
+
+const productsData = [
+  // KITCHEN
+  {
+    id: 1,
+    name: "Microwave Oven",
+    description: "Compact microwave oven for quick meals.",
+    price: 120,
+    category: "Kitchen",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/79/1294422/1.jpg?8666"
+  },
+  {
+    id: 2,
+    name: "Refrigerator",
+    description: "Double-door refrigerator with freezer.",
+    price: 950,
+    category: "Kitchen",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/70/096215/1.jpg?1020"
+  },
+  {
+    id: 3,
+    name: "Blender",
+    description: "High-speed blender for smoothies and soups.",
+    price: 70,
+    category: "Kitchen",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/52/3909932/1.jpg?7286"
+  },
+  {
+    id: 4,
+    name: "Gas Cooker",
+    description: "4-burner gas cooker with oven.",
+    price: 300,
+    category: "Kitchen",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/29/9134252/1.jpg?4187"
+  },
+    {
+    id: 15,
+    name: "Air Fryer",
+    description: "12L Digital Electric Hot Grill & Airfryer Oven -Black",
+    price: 300,
+    category: "Kitchen",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/28/0978452/1.jpg?4793"
+  },
+    {
+    id: 16,
+    name: "Electric Kettle",
+    description: "Electric Kettle With Boil Dry Protection & Auto-Shut Off ",
+    price: 300,
+    category: "Kitchen",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/82/0188642/1.jpg?4865"
+  },
+  // ENTERTAINMENT & COMFORT
+  {
+    id: 5,
+    name: "Smart TV",
+    description: "5 Inch 4K UHD Android Smart Tv With Built-In WIFI - Black",
+    price: 800,
+    category: "Entertainment & Comfort",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/03/0541701/1.jpg?5111"
+  },
+  {
+    id: 6,
+    name: "Soundbar",
+    description: "Soundbar Speaker System Ac/Dc With Remote Control SD Card And Remote Control",
+    price: 200,
+    category: "Entertainment & Comfort",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/15/2022942/1.jpg?2585"
+  },
+  {
+    id: 14,
+    name: "Massage Chair",
+    description: "Full-body massage chair for relaxation.",
+    price: 1200,
+    category: "Entertainment & Comfort",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/43/8200152/1.jpg?5037"
+  },
+  {
+    id: 13,
+    name: "Play Station",
+    description: "Sony PlayStation Refurbished Ps4 Standard With Free Fifa Game",
+    price: 1500,
+    category: "Entertainment & Comfort",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/36/674078/1.jpg?8666"
+  },
+  {
+    id: 40,
+    name: "Humidifier",
+    description: "Five-hole Spray Humidifier Electric Fan",
+    price: 1250,
+    category: "Entertainment & Comfort",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/73/5316602/1.jpg?3371"
+  },
+   {
+    id: 13,
+    name: "Cooling Fan",
+    description: "Stand & Wall Fan with Powerful Cooling With Adjustable Height ",
+    price: 1500,
+    category: "Entertainment & Comfort",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/49/6313652/1.jpg?0112"
+  },
+
+  // CLEANING & LAUNDRY
+  {
+    id: 9,
+    name: "Washing Machine",
+    description: "Front-load washing machine with 8kg capacity.",
+    price: 450,
+    category: "Cleaning & Laundry",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/87/1848932/1.jpg?7787"
+  },
+  {
+    id: 10,
+    name: "Vacuum Cleaner",
+    description: "Vacuum cleaner with powerful suction.",
+    price: 150,
+    category: "Cleaning & Laundry",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/42/7624561/1.jpg?5120"
+  },
+  {
+    id: 11,
+    name: "Steam Iron",
+    description: "Fast-heating steam iron for crisp clothes.",
+    price: 40,
+    category: "Cleaning & Laundry",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/79/9091222/1.jpg?9809"
+  },
+  {
+    id: 12,
+    name: "Clothes Dryer",
+    description: "Portable electric cloth dryer",
+    price: 300,
+    category: "Cleaning & Laundry",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/05/7052952/1.jpg?4214"
+  },
+  {
+    id: 12,
+    name: "Car Washer",
+    description: "Electric Pressure Car Washer",
+    price: 4200,
+    category: "Cleaning & Laundry",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/08/2666812/1.jpg?1719"
+  },
+  {
+    id: 12,
+    name: "Steam Cleaner",
+    description: "Multifunctional High Pressure Steam Cleaner Portable",
+    price: 600,
+    category: "Cleaning & Laundry",
+    image: "https://ug.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/83/2613502/1.jpg?1142"
+  }
+
+];
+
+export default productsData;
+
+
